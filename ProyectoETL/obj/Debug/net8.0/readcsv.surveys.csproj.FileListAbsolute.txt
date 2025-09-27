@@ -1,0 +1,17 @@
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\bin\Debug\net8.0\readcsv.surveys.exe
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\bin\Debug\net8.0\readcsv.surveys.deps.json
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\bin\Debug\net8.0\readcsv.surveys.runtimeconfig.json
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\bin\Debug\net8.0\readcsv.surveys.dll
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\bin\Debug\net8.0\readcsv.surveys.pdb
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\bin\Debug\net8.0\CsvHelper.dll
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.csproj.AssemblyReference.cache
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.AssemblyInfoInputs.cache
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.AssemblyInfo.cs
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.csproj.CoreCompileInputs.cache
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv..1C29263D.Up2Date
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.dll
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\refint\readcsv.surveys.dll
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.pdb
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\readcsv.surveys.genruntimeconfig.cache
+C:\Users\tomas\My Drive\NEXTCLOUD\TOMAS\ITLA\Big Data (Electiva 1)\Proyectos\readcsv.surveys\obj\Debug\net8.0\ref\readcsv.surveys.dll
